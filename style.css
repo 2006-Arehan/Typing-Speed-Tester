@@ -1,0 +1,182 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+
+    min-height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:linear-gradient(
+        45deg,
+        #00DBDE,
+        #FC00FF,
+        #00DBDE
+    );
+
+    background-size:300% 300%;
+    animation:bgAnimation 8s infinite;
+}
+
+@keyframes bgAnimation{
+
+    0%{
+        background-position:0%;
+    }
+
+    50%{
+        background-position:100%;
+    }
+
+    100%{
+        background-position:0%;
+    }
+}
+
+.container{
+
+    width:800px;
+    padding:30px;
+
+    background:rgba(255,255,255,0.15);
+    backdrop-filter:blur(15px);
+
+    border-radius:20px;
+
+    box-shadow:0 0 25px rgba(0,0,0,0.3);
+
+    text-align:center;
+}
+
+h1{
+    color:white;
+    margin-bottom:20px;
+}
+
+.timer{
+
+    color:white;
+    font-size:24px;
+    margin-bottom:20px;
+}
+
+.paragraph{
+
+    background:white;
+    padding:20px;
+    border-radius:10px;
+
+    font-size:18px;
+    line-height:1.8;
+    margin-bottom:20px;
+}
+
+textarea{
+
+    width:100%;
+    height:140px;
+
+    resize:none;
+    padding:15px;
+
+    border:none;
+    outline:none;
+    border-radius:10px;
+
+    font-size:18px;
+}
+
+.progress-container{
+
+    margin-top:20px;
+
+    width:100%;
+    height:15px;
+
+    background:white;
+    border-radius:20px;
+
+    overflow:hidden;
+}
+
+.progress-bar{
+
+    width:0%;
+    height:100%;
+
+    background:lime;
+
+    transition:0.3s;
+}
+.performance{
+    margin-top:20px;
+    padding:15px;
+    background:white;
+    border-radius:10px;
+    font-size:20px;
+    font-weight:bold;
+    animation: pop 0.5s ease;
+}
+
+.results{
+
+    display:flex;
+    justify-content:space-between;
+
+    margin-top:25px;
+
+    animation:pop 0.7s ease;
+}
+
+@keyframes pop{
+
+    from{
+        transform:scale(0);
+    }
+
+    to{
+        transform:scale(1);
+    }
+}
+
+.card{
+
+    width:30%;
+    background:white;
+    padding:20px;
+
+    border-radius:15px;
+}
+
+.card h2{
+
+    color:#FC00FF;
+}
+
+button{
+
+    margin-top:25px;
+
+    padding:15px 25px;
+
+    border:none;
+    border-radius:10px;
+
+    font-size:18px;
+    cursor:pointer;
+}
+
+button:hover{
+
+    transform:scale(1.1);
+
+    transition:0.3s;
+
+    box-shadow:0 0 20px cyan;
+}

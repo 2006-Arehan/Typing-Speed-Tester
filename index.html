@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Typing Speed Tester</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+
+<div class="container">
+
+    <h1>⌨️ Typing Speed Tester</h1>
+
+    <div class="timer">
+        Time Left: <span id="time">60</span>s
+    </div>
+
+    <div class="paragraph" id="paragraph">
+        The quick brown fox jumps over the lazy dog and loves learning JavaScript every day.
+    </div>
+
+    <textarea
+        id="input"
+        placeholder="Start typing here..."
+    ></textarea>
+
+    <div class="progress-container">
+        <div class="progress-bar" id="progress"></div>
+    </div>
+
+    <div class="results">
+        <div class="performance" id="performance">
+    Start typing to see your performance!
+</div>
+
+        <div class="card">
+            <h2 id="wpm">0</h2>
+            <p>WPM</p>
+        </div>
+        
+
+        <div class="card">
+            <h2 id="accuracy">0%</h2>
+            <p>Accuracy</p>
+        </div>
+
+        <div class="card">
+            <h2 id="typed">0</h2>
+            <p>Characters</p>
+        </div>
+
+    </div>
+
+    <button onclick="restartTest()">
+        Restart Test
+    </button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
