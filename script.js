@@ -23,9 +23,6 @@ const paragraphs = [
 "Consistency is the key to mastering any technical skill and building amazing projects."
 
 ];
-
-
-// Start timer
 function startTimer(){
 
     interval = setInterval(() => {
@@ -46,8 +43,6 @@ function startTimer(){
     },1000);
 }
 
-
-// Typing Event
 input.addEventListener("input",()=>{
 
     if(!timerStarted){
@@ -61,8 +56,6 @@ input.addEventListener("input",()=>{
 });
 
 
-
-// Calculate WPM and Accuracy
 function calculateStats(){
 
     const original = paragraph.innerText;
@@ -111,8 +104,6 @@ else {
     performance.innerText = "Typing Master! 🚀";
 }
 
-
-    // Progress Bar
     let percent = (typed.length/original.length)*100;
 
     if(percent > 100){
@@ -121,9 +112,6 @@ else {
 
     progress.style.width = percent + "%";
 }
-
-
-// Final Result
 function showFinalResult(){
 
     const wpm = Number(wpmDisplay.innerText);
@@ -144,8 +132,6 @@ function showFinalResult(){
 
 }
 
-
-// Restart
 function restartTest(){
 
     clearInterval(interval);
@@ -165,7 +151,6 @@ function restartTest(){
     wpmDisplay.innerText = 0;
 
 
-    // Random paragraph
     paragraph.innerText =
     paragraphs[Math.floor(Math.random() * paragraphs.length)];
 }
